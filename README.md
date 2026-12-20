@@ -1,12 +1,10 @@
 # Vertia Dark
 
-A dark Omarchy theme with muted teal accents and two paper-textured alpine nightscapes.
-
-Tema escuro com destaques em verde-azulado e duas paisagens alpinas noturnas em textura de papel.
+The official dark Omarchy theme from [Vertia](https://usevertia.com), with muted teal accents and two paper-textured alpine nightscapes.
 
 ![Vertia Dark wallpaper](preview.png)
 
-## Install · Instalar
+## Install
 
 ```sh
 omarchy theme install https://github.com/caniswim/omarchy-vertia-dark-theme.git
